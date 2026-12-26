@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">JARVIS</string>
+    <string name="shortcut_listen_short">Listen</string>
+    <string name="shortcut_listen_long">Ask JARVIS</string>
+    <string name="shortcut_disabled">Listening shortcut unavailable</string>
+    <string name="notification_channel_name">JARVIS Background Listening</string>
+    <string name="notification_channel_desc">Shows when JARVIS is ready to listen in the background.</string>
+    <string name="notification_title">JARVIS</string>
+    <string name="notification_text_idle">Ready to listen</string>
+    <string name="notification_text_listening">Listening for wake word…</string>
+    <string name="notification_action_talk">Talk</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="chip_listening">LISTENING</string>
+    <string name="chip_thinking">THINKING</string>
+    <string name="chip_speaking">SPEAKING</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_history">Chat History</string>
+    <string name="cd_notes">Voice Notes</string>
+    <string name="cd_orb">JARVIS orb. Tap to talk or interrupt.</string>
+    <string name="cd_mic">Microphone</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_keyboard">Type a message</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_demo_cycle">Cycle orb demo state</string>
+</resources>
